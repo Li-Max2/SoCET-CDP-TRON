@@ -5,9 +5,13 @@ The arcade game TRON in system verilog!
 https://github.com/user-attachments/assets/d67251e6-3ad7-43aa-9301-3de5a3b63e5e
 
 ## Demo Video (Player - Blue vs. Bot - Red)
+
 #2nd iteration
+
 https://github.com/user-attachments/assets/df81f6f2-1e40-463e-af82-330045fc17d1
+
 #1st iteration
+
 https://github.com/user-attachments/assets/695d00bc-2d0c-4954-8350-7933ab626a25
 
 ## RTL Diagram
